@@ -1,5 +1,5 @@
 "this is d10b" 
-"this is the second stage" 
-"this is the third stage" 
+"this is the second chutiya" 
+"this is the third chutiya" 
 "this is D10B" 
-"this is the second change"
+"this is the second chutiya"
